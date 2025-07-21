@@ -4,7 +4,7 @@ Below you will find a list of proposed projects. Each idea includes essential in
 
 ## Important Notes for Applicants
 
-* **Project Scope:** Some projects might be adaptable in scope to fit GSoC's 175-hour or 350-hour options, or Outreachy's 40-hour/week commitment. Discuss this with your mentor.
+* **Project Scope:** Some projects might be adaptable in scope to fit _GSoC_'s 175-hour or 350-hour options, or _Outreachy_'s 40-hour/week commitment. Discuss this with your mentor.
 * **Skill Requirements:** While specific programming languages and technologies are listed, enthusiasm and a willingness to learn are often just as important. Don't be discouraged if you don't know every single technology listed.
 * **Community Engagement:** We highly recommend engaging with our community before applying. This could involve contributing to our repositories, participating in discussions, or attending our meetings (if any).
 
